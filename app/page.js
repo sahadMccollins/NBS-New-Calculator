@@ -706,7 +706,6 @@ export default function Home() {
             padding: 8px 0;
           }
           .summary-stats > div:first-child {
-            border-right: 1px solid var(--border);
             padding-right: 12px;
           }
           .report-btn {
@@ -716,7 +715,7 @@ export default function Home() {
           .header-row {
             flex-direction: column;
             align-items: flex-start !important;
-            gap: 4px !important;
+            gap: 20px !important;
           }
           .header-row h1 { font-size: 20px !important; }
           .page-wrap { padding: 20px 14px 120px !important; }
@@ -825,7 +824,7 @@ export default function Home() {
               <div style={{ fontFamily: "Syne, sans-serif", fontWeight: 800, fontSize: 22, color: "var(--accent)" }}>NBS Group</div>
               <div style={{ fontSize: 11, color: "var(--muted)", marginTop: 3, textTransform: "uppercase", letterSpacing: "0.1em" }}>Energy Solutions</div>
             </div>
-            <div style={{ textAlign: "right" }}>
+            <div style={{ textAlign: "" }}>
               <h1 style={{ fontFamily: "Syne, sans-serif", fontWeight: 800, fontSize: 26, letterSpacing: -0.5, color: "var(--text)" }}>
                 Appliance <span style={{ color: "var(--accent)" }}>Energy</span> Calculator
               </h1>
